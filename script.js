@@ -16,8 +16,28 @@ revealElements.forEach((el) => {
   revealObserver.observe(el);
 });
 
-// Mobile Navbar Toggle (Placeholder for real projects)
-// In this case, we'll keep it simple or just use a basic link list
+// Mobile Navbar Toggle
+const menuToggle = document.querySelector(".menu-toggle");
+const navLinks = document.querySelector(".nav-links");
+
+if (menuToggle && navLinks) {
+  menuToggle.addEventListener("click", () => {
+    menuToggle.classList.toggle("active");
+    navLinks.classList.toggle("active");
+    document.body.classList.toggle("menu-open");
+    document.body.style.overflow = navLinks.classList.contains("active") ? "hidden" : "auto";
+  });
+
+  // Close menu when clicking a link
+  document.querySelectorAll(".nav-link").forEach(link => {
+    link.addEventListener("click", () => {
+      menuToggle.classList.remove("active");
+      navLinks.classList.remove("active");
+      document.body.classList.remove("menu-open");
+      document.body.style.overflow = "auto";
+    });
+  });
+}
 
 // Form Submission (Simple feedback)
 const contactForm = document.querySelector("#contactForm");

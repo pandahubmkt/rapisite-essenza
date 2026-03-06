@@ -14,15 +14,37 @@
     "@context": "https://schema.org",
     "@type": "BeautySalon",
     "name": "Essenza Estética",
-    "description": "Clínica de estética avançada em Sorocaba com 10 anos de experiência.",
+    "description": "Clínica de estética avançada em Sorocaba. Especialistas em harmonização facial, botox e criolipólise com 10 anos de experiência.",
+    "url": "https://rapisite-essenza.vercel.app",
+    "telephone": "+5515998765432",
     "address": {
       "@type": "PostalAddress",
+      "streetAddress": "Rua Sorocaba, 123",
       "addressLocality": "Sorocaba",
       "addressRegion": "SP",
+      "postalCode": "18000-000",
       "addressCountry": "BR"
     },
-    "telephone": "Agende sua avaliação",
-    "url": "https://essenzaestetica.com.br"
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": -23.5015,
+      "longitude": -47.4526
+    },
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "opens": "09:00",
+      "closes": "18:00"
+    },
+    "sameAs": [
+      "https://www.instagram.com/essenzaestetica"
+    ]
   }
   </script>
 </head>
@@ -31,12 +53,18 @@
   <!-- Navbar -->
   <nav class="navbar">
     <div class="container nav-container">
-      <a href="index.html" class="logo">ESSENZA ESTÉTICA</a>
+      <a href="/" class="logo">ESSENZA ESTÉTICA</a>
       <ul class="nav-links">
-        <li><a href="index.html" class="nav-link active">Home</a></li>
-        <li><a href="sobre.html" class="nav-link">Sobre</a></li>
-        <li><a href="contato.html" class="nav-link">Contato</a></li>
+        <li><a href="/" class="nav-link active">Home</a></li>
+        <li><a href="/sobre" class="nav-link">Sobre</a></li>
+        <li><a href="/contato" class="nav-link">Contato</a></li>
+        <li class="mobile-only"><a href="https://wa.me/5515998765432?text=Olá, vim pelo site!" target="_blank" class="nav-cta">Agende sua avaliação</a></li>
       </ul>
+      <button class="menu-toggle" aria-label="Abrir menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
       <a href="https://wa.me/5515998765432?text=Olá, vim pelo site!" target="_blank" class="nav-cta">Agende sua avaliação</a>
     </div>
   </nav>
@@ -198,15 +226,15 @@
   <footer>
     <div class="container footer-grid">
       <div class="footer-info">
-        <a href="index.html" class="logo">ESSENZA ESTÉTICA</a>
+        <a href="/" class="logo">ESSENZA ESTÉTICA</a>
         <p>Essenza Estética: Sua beleza é nossa essência.</p>
       </div>
       <div class="footer-links">
         <h4>Links Rápidos</h4>
         <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="sobre.html">Sobre</a></li>
-          <li><a href="contato.html">Contato</a></li>
+          <li><a href="/">Home</a></li>
+          <li><a href="/sobre">Sobre</a></li>
+          <li><a href="/contato">Contato</a></li>
         </ul>
       </div>
       <div class="footer-links">
