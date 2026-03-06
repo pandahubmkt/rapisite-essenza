@@ -21,11 +21,27 @@ const menuToggle = document.querySelector(".menu-toggle");
 const navLinks = document.querySelector(".nav-links");
 
 if (menuToggle && navLinks) {
+  // Create overlay if it doesn't exist
+  let overlay = document.querySelector(".menu-overlay");
+  if (!overlay) {
+    overlay = document.createElement("div");
+    overlay.classList.add("menu-overlay");
+    document.body.appendChild(overlay);
+  }
+
   menuToggle.addEventListener("click", () => {
     menuToggle.classList.toggle("active");
     navLinks.classList.toggle("active");
     document.body.classList.toggle("menu-open");
     document.body.style.overflow = navLinks.classList.contains("active") ? "hidden" : "auto";
+  });
+
+  // Close menu when clicking overlay
+  overlay.addEventListener("click", () => {
+    menuToggle.classList.remove("active");
+    navLinks.classList.remove("active");
+    document.body.classList.remove("menu-open");
+    document.body.style.overflow = "auto";
   });
 
   // Close menu when clicking a link
