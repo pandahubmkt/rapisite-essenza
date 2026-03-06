@@ -20,7 +20,7 @@ revealElements.forEach((el) => {
 // In this case, we'll keep it simple or just use a basic link list
 
 // Form Submission (Simple feedback)
-const contactForm = document.querySelector("#contact-form");
+const contactForm = document.querySelector("#contactForm");
 if (contactForm) {
   contactForm.addEventListener("submit", (e) => {
     e.preventDefault();
